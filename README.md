@@ -2,12 +2,6 @@
 
 A lightweight local Linux audiobook player for `.m4b` files. It scans folders into a SQLite library, plays with native GStreamer, and remembers playback position for each book.
 
-## Why this stack
-
-- **Python + Tkinter UI**: already available on many Linux installs and simple to move between Kali/Ubuntu.
-- **GStreamer playback**: native Linux multimedia stack; handles `.m4b` when the libav plugin is installed.
-- **SQLite library**: no server required; stores file path, title, duration, and progress.
-
 ## Install dependencies
 
 ### Kali / Debian / Ubuntu
@@ -57,7 +51,7 @@ Default database location:
 ~/.local/share/m4b-library-player/library.sqlite3
 ```
 
-## Features now
+## Features for now
 
 - Recursively scans folders for `.m4b`, `.m4a`, `.mp3`, and `.aac` files.
 - Builds a local library list.
